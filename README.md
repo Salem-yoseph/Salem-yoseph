@@ -1,5 +1,5 @@
 <!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hi%20There,%20I%27m%20Salem!&fontSize=42&fontColor=fff&fontAlignY=38&desc=Mobile%20%26%20Backend%20Engineer%20%E2%80%A2%20Embedded%20%26%20Robotics&descAlignY=62&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hi%20There,%20I'm%20Salem!&fontSize=42&fontColor=fff&fontAlignY=45"/>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Salem-yoseph&label=Profile%20views&color=6c5ce7&style=flat-square" alt="Profile views" />
