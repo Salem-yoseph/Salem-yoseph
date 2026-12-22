@@ -4,17 +4,13 @@
 
 ---
 
-### 👩‍💻 About Me
+### About
 
-Hi, I'm **Salem Yoseph Abate**, an **Electrical and Computer Engineering** graduate based in **Addis Ababa, Ethiopia**. I design and build end-to-end systems — from scalable **Backend & SaaS** architectures and cross-platform **Mobile Apps** to intelligent **Embedded Systems & Robotics**.
+I am **Salem Yoseph Abate**, an Electrical and Computer Engineering graduate based in Addis Ababa, Ethiopia. I specialize in designing and building end-to-end systems—ranging from scalable backend and SaaS architectures using Spring Boot to cross-platform mobile applications with Flutter and Dart.
 
-- 📱 **Mobile Development:** Building cross-platform, responsive mobile applications with **Flutter & Dart**
-- ⚙️ **Backend & SaaS:** Architecting RESTful APIs, authentication, databases, and scalable cloud-ready services with **Spring Boot**
-- 🤖 **Embedded Systems & Robotics:** Developing firmware, sensor integration, and real-time control systems with **ESP32, Arduino, C/C++**
-- 👀 **Interests:** AI integration, clean architecture, distributed systems, and cross-platform software
-- 🤝 **Open to:** Collaborating on open-source projects, SaaS products, and hardware-software solutions
-- 📫 **Reach me at:** **yosephsalem494@gmail.com**
+My work also extends into embedded systems and robotics, where I develop firmware, sensor integrations, and real-time control systems using C, C++, and ESP32. I am focused on clean architecture, AI integration, and building reliable, production-grade software.
 
+Open to collaborating on open-source software, SaaS platforms, and hardware-software engineering projects. For inquiries or collaboration, feel free to reach out via [Email](mailto:yosephsalem494@gmail.com) or [LinkedIn](https://www.linkedin.com/in/salemyoseph).
 ---
 
 ### 🛠️ Tech Stack & Ecosystem
