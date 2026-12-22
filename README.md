@@ -80,14 +80,7 @@ Hi, I'm **Salem Yoseph Abate**, an **Electrical and Computer Engineering** gradu
 
 ---
 
-### 📊 GitHub Stats
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Salem-yoseph&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Salem's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Salem-yoseph&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-</p>
-
----
 
 ### 🤝 Connect With Me
 
