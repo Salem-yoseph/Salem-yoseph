@@ -1,18 +1,6 @@
 <!-- Header Banner -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hi%20There,%20I'm%20Salem!&fontSize=42&fontColor=fff&fontAlignY=45"/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Salem-yoseph&label=Profile%20views&color=6c5ce7&style=flat-square" alt="Profile views" />
-  <a href="https://www.linkedin.com/in/salemyoseph" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/salem.jo12/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:yosephsalem494@gmail.com">
-    <img src="https://img.shields.io/badge/Email-yosephsalem494%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
 
 ---
 
